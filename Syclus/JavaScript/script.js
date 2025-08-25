@@ -1,0 +1,1 @@
+console.log('Olá, seja bem-vindo(a) ao meu primeiro projeto independente envolvendo JavaScript. É notável ver que é um bloco de notas com uma interface mais moderna e simples, como os de computador. Ele é fácil e rápido e gera salvamento automático em PDF, sendo assim, mais prático na parte de exportar o arquivo.')
